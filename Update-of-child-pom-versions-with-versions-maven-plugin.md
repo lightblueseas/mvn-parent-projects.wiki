@@ -6,4 +6,4 @@ mvn -N versions:update-child-modules
 
 This will change all versions of the child projects.
 
-A detailed explanation is [here](http://www.mojohaus.org/versions-maven-plugin/examples/update-child-modules.html)
+For a more detailed explanation you can follow [this](http://www.mojohaus.org/versions-maven-plugin/examples/update-child-modules.html) link.

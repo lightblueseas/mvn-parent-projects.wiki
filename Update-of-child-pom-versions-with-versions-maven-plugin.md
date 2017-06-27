@@ -1,0 +1,1 @@
+A detailed explanation is [here](http://www.mojohaus.org/versions-maven-plugin/examples/update-child-modules.html)

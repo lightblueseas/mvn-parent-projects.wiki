@@ -18,4 +18,5 @@ Here is the description how to release a new stable version of the develop branc
 - Now we can make a maven [deploy](https://github.com/lightblueseas/mvn-parent-projects/issues/2). This will deploy the new version in the public maven repository where it will be accessible.
 - Next step is to publish the new release in git. This means to create a new remote branch with the version release. In eclipse select project go to context menu and select Team -> Git Flow -> Publish Release.
 - Now we finish the release by select project go to context menu and select Team -> Git Flow -> Finish Release. This will switch to the develop branch.
+- The master branch contains always the last stable release. So we have to merge the new release or hotfix version to the master branch.
 - To get ready for the new development cycle we have to update a new SNAPSHOT version.

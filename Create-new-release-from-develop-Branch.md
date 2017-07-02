@@ -1,4 +1,12 @@
-We use the gitflow branch model for create release version. Use the eclipse-plugin for it.
+# Overview
+
+In this section we describe how to release a new stable version. Preconditions are:
+
+- 'Git Flow'-branch model with git 
+- For the version numbers we use [Semantic Versioning 2.0.0](http://semver.org/)
+- source code have formatted uniformed. Javadoc build have no errors. Licence headers contains the appropriate license.
+
+For the 'Git Flow'-branch model we will use the eclipse-plugin.
 
 When the develop branch is ready for a new release what are the steps to make a new release version?
 
@@ -7,3 +15,7 @@ Here is the description how to release a new stable version of the develop branc
 - Update all SNAPSHOT version in the pom with release versions.
 - Update the mvn version in README.md file.
 - In eclipse select project go to context menu and select Team -> Git Flow -> Start Release. A dialog pops up where you can enter the release number. Click OK. You can see now that you are on a new release branch.
+- Now we can make a maven [deploy](https://github.com/lightblueseas/mvn-parent-projects/issues/2). This will deploy the new version in the public maven repository where it will be accessible.
+- Next step is to publish the new release in git. This means to create a new remote branch with the version release. In eclipse select project go to context menu and select Team -> Git Flow -> Publish Release.
+- Now we finish the release by select project go to context menu and select Team -> Git Flow -> Finish Release. This will switch to the develop branch.
+- To get ready for the new development cycle we have to update a new SNAPSHOT version.

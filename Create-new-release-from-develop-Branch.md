@@ -5,6 +5,11 @@ In this section we describe how to release a new stable version. Preconditions a
 - 'Git Flow'-branch model with git 
 - For the version numbers we use [Semantic Versioning 2.0.0](http://semver.org/)
 - source code have formatted uniformed. Javadoc build have no errors. Licence headers contains the appropriate license.
+- optional run maven command 
+```shell
+mvn versions:display-dependency-updates
+```
+for resolve new dependency updates
 
 For the 'Git Flow'-branch model we will use the eclipse-plugin.
 

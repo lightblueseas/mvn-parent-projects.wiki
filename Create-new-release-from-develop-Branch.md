@@ -13,14 +13,14 @@ for resolve new dependency updates
 
 For the 'Git Flow'-branch model we will use the eclipse-plugin.
 
-When the develop branch is ready for a new release what are the steps to make a new release version?
-
-the develop branch is ready for a new release when:
+The develop branch is ready for a new release when:
 
 - CI build is green what means all unit tests are green.
 - source code is with the project formatter formatted and members are sorted.
 - no javadoc warnings exists.
 - all license headers exists.
+
+When the develop branch is ready for a new release what are the steps to make a new release version?
 
 Here is the description how to release a new stable version of the develop branch:
 

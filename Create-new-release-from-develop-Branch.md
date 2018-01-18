@@ -15,6 +15,13 @@ For the 'Git Flow'-branch model we will use the eclipse-plugin.
 
 When the develop branch is ready for a new release what are the steps to make a new release version?
 
+the develop branch is ready for a new release when:
+
+- CI build is green what means all unit tests are green.
+- source code is with the project formatter formatted and members are sorted.
+- no javadoc warnings exists.
+- all license headers exists.
+
 Here is the description how to release a new stable version of the develop branch:
 
 - Update all SNAPSHOT version in the pom with release versions. If you have a multi module project you can use the versions-maven-plugin for it. Example of [use](https://github.com/lightblueseas/mvn-parent-projects/wiki/Update-of-child-pom-versions-with-versions-maven-plugin)

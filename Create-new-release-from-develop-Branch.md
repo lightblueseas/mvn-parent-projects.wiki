@@ -4,7 +4,6 @@ In this section we describe how to release a new stable version. Preconditions a
 
 - 'Git Flow'-branch model with git 
 - For the version numbers we use [Semantic Versioning 2.0.0](http://semver.org/)
-- source code have formatted uniformed. Javadoc build have no errors. Licence headers contains the appropriate license.
 - optional run maven command 
 ```shell
 mvn versions:display-dependency-updates
@@ -16,9 +15,9 @@ For the 'Git Flow'-branch model we will use the eclipse-plugin.
 The develop branch is ready for a new release when:
 
 - CI build is green what means all unit tests are green.
-- source code is with the project formatter formatted and members are sorted.
-- no javadoc warnings exists.
-- all license headers exists.
+- source code have formatted uniformed with the project formatter formatted and members are sorted.
+- no javadoc warnings exists. Javadoc build have no errors.
+- all license headers exists. Licence headers contains the appropriate license.
 
 When the develop branch is ready for a new release what are the steps to make a new release version?
 

@@ -6,7 +6,7 @@ Release version numbers will be incremented in the following format:
 
 For more information on SemVer you can visit [semver.org](http://semver.org/).
 
-The only exception from the official guidelines are the following:
+The only exception from the official guidelines are as following:
 
 If the minor and patch version ends with a zero then the minor and the patch can be omitted.
  

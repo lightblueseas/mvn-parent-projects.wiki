@@ -1,0 +1,1 @@
+[Simple-Semantic-Versioning](https://github.com/lightblueseas/mvn-parent-projects/wiki/Simple-Semantic-Versioning)

@@ -1,1 +1,1 @@
-[Simplified-Semantic-Versioning](https://github.com/lightblueseas/mvn-parent-projects/wiki/Simplified-Semantic-Versioning)
+Moved to [Simplified-Semantic-Versioning](https://github.com/lightblueseas/mvn-parent-projects/wiki/Simplified-Semantic-Versioning)

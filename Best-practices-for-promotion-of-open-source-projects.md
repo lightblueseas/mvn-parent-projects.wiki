@@ -15,3 +15,4 @@ The intend of this page is to write what are good practices for promote open pro
 # additional links
 
 - [dev.to](https://dev.to/donita/how-do-you-make-your-portfoliogithub-profile-standout-ma8?utm_source=additional_box&utm_medium=internal&utm_campaign=regular&booster_org=) How do you make your portfolio/GitHub profile standout?
+- [opensource.guide/](https://opensource.guide/)
